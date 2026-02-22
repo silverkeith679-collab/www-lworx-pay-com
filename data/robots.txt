@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lworx-pay.com/sitemap.xml
